@@ -1,0 +1,5 @@
+interface:
+  display_name: "Visual PPT Preview to Editable"
+  short_description: "Preview-first executive PPTX reconstruction."
+  brand_color: "#00AEEF"
+  default_prompt: "Use $visual-ppt-preview-to-editable to turn my outline and reference style into preview images first, then an editable PPTX after approval."
